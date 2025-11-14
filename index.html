@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Celebrare Editor</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+  <aside class="left-panel">
+      <div class="brand">
+        <i class="fa-solid fa-pen-nib"></i> Editor
+      </div>
+
+      <div class="panel-section">
+        <div class="section-title">Pages</div>
+        <div class="swiper thumbs-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide thumb"><img src="images/slide1.jpg" alt="Page 1"></div>
+            <div class="swiper-slide thumb"><img src="images/slide2.jpeg" alt="Page 2"></div>
+            <div class="swiper-slide thumb"><img src="images/slide3.jpeg" alt="Page 3"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <div class="section-title">Content</div>
+        <div class="controls">
+          <button id="addTextBtn" class="btn-primary"><i class="fa-solid fa-plus"></i> Add Text</button>
+          <button id="deleteTextBtn" class="btn-danger"><i class="fa-solid fa-trash"></i> Delete</button>
+        </div>
+        
+        <div class="input-group">
+            <label>Edit Text</label>
+            <textarea id="leftText" placeholder="Select a text layer..."></textarea>
+        </div>
+      </div>
+  </aside>
+
+
+  <main class="editor-area">
+      <div class="swiper main-swiper">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <div class="canvas" data-slide-index="0">
+              <img class="bg-image" src="images/slide1.jpg">
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="canvas" data-slide-index="1">
+              <img class="bg-image" src="images/slide2.jpeg">
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="canvas" data-slide-index="2">
+              <img class="bg-image" src="images/slide3.jpeg">
+            </div>
+          </div>
+
+        </div>
+
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+
+        <div class="swiper-pagination"></div>
+      </div>
+  </main>
+
+
+  <aside class="right-panel">
+      <div class="panel-header">
+          <span class="panel-label">Properties</span>
+          <div class="meta" id="selectedInfo">None</div>
+      </div>
+
+      <div class="tool-section">
+        <label>Typography</label>
+        <div class="custom-select-wrapper">
+            <select id="fontFamily">
+                <option value="Poppins">Poppins</option>
+                <option value="Inter">Inter</option>
+                <option value="Dancing Script">Dancing Script</option>
+                <option value="Great Vibes">Great Vibes</option>
+                <option value="Playfair Display">Playfair Display</option>
+                <option value="Roboto">Roboto</option>
+                <option value="Montserrat">Montserrat</option>
+                <option value="Brush Script MT">Brush Script</option>
+            </select>
+            <i class="fa-solid fa-chevron-down select-arrow"></i>
+        </div>
+      </div>
+
+      <div class="tool-section">
+        <label>Size & Color</label>
+        <div class="row-control">
+            <input id="fontSize" type="range" min="12" max="100" value="30">
+            <div class="color-wrapper">
+                <input id="fontColor" type="color" value="#3a2b12">
+            </div>
+        </div>
+      </div>
+
+      <div class="tool-section">
+        <label>Style & Align</label>
+        <div class="toolbar">
+            <button id="boldBtn"><i class="fa-solid fa-bold"></i></button>
+            <button id="italicBtn"><i class="fa-solid fa-italic"></i></button>
+            <div class="divider"></div>
+            <button id="alignLeft"><i class="fa-solid fa-align-left"></i></button>
+            <button id="alignCenter"><i class="fa-solid fa-align-center"></i></button>
+            <button id="alignRight"><i class="fa-solid fa-align-right"></i></button>
+        </div>
+      </div>
+
+  </aside>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
